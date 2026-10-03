@@ -1,3 +1,5 @@
+[Descargas](https://img.shields.io/github/downloads/Bonillayuli/Mi-calendario-jax/V1.0/total?label=Descargas)
+
 ¡Hola! Soy Yuls Bonilla y esta es la Wiki oficial de **Mi Calendario Jax**, una aplicación de calendario para Android inspirada en Jax de *The Amazing Digital Circus*.
 
 La app fue hecha para tener un calendario mucho más divertido, personalizado y diferente a un calendario normal, con animaciones, widgets, temas especiales y varias herramientas para organizar tus días.
